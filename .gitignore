@@ -1,0 +1,6 @@
+game.exe
+*.o
+*.obj
+*.dll
+build/
+.vscode/
