@@ -36,4 +36,4 @@ Proiectul este impartit in mai multe clase:
 - ValueLimiter - clasa template pentru limitarea vietii inamicului la 0 sau maxHealth in caz de regenerare
 
 Pentru compilare am folosit comanda:
-g++ main.cpp Game.cpp Player.cpp Enemy.cpp Bullet.cpp EnemyFactory.cpp ScoreRules.cpp EnemyStatsDatabase.cpp GameState.cpp -o game.exe -std=c++17 -lsfml-graphics -lsfml-window -lsfml-system
+- g++ main.cpp Game.cpp Player.cpp Enemy.cpp Bullet.cpp EnemyFactory.cpp ScoreRules.cpp EnemyStatsDatabase.cpp GameState.cpp -o game.exe -std=c++17 -lsfml-graphics -lsfml-window -lsfml-system
